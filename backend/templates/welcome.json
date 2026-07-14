@@ -1,0 +1,29 @@
+{
+  "id": "welcome",
+  "name": "Willkommens-Mail",
+  "template": "welcome.hbs",
+  "subject": "Willkommen bei Champion Masters, {{firstName}}!",
+  "placeholders": [
+    {
+      "key": "firstName",
+      "label": "Vorname",
+      "type": "text",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "clubName",
+      "label": "Verein",
+      "type": "text",
+      "required": true,
+      "default": "Champion Masters"
+    },
+    {
+      "key": "message",
+      "label": "Persönliche Nachricht",
+      "type": "textarea",
+      "required": false,
+      "default": "Schön, dass du dabei bist!"
+    }
+  ]
+}

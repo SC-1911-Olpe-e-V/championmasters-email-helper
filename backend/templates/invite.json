@@ -1,0 +1,50 @@
+{
+  "id": "invite",
+  "name": "Event-Einladung",
+  "template": "invite.hbs",
+  "subject": "Einladung: {{eventName}} am {{eventDate}}",
+  "placeholders": [
+    {
+      "key": "firstName",
+      "label": "Vorname",
+      "type": "text",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "eventName",
+      "label": "Event-Name",
+      "type": "text",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "eventDate",
+      "label": "Datum",
+      "type": "text",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "location",
+      "label": "Ort",
+      "type": "text",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "seats",
+      "label": "Reservierte Plätze",
+      "type": "number",
+      "required": false,
+      "default": "1"
+    },
+    {
+      "key": "notes",
+      "label": "Zusätzliche Hinweise",
+      "type": "textarea",
+      "required": false,
+      "default": ""
+    }
+  ]
+}

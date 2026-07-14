@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+  <body style="margin:0;padding:0;background:#f4f5f7;font-family:Arial,Helvetica,sans-serif;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f5f7;padding:24px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:8px;overflow:hidden;">
+            <tr>
+              <td style="background:#0b5fff;padding:24px 32px;color:#ffffff;font-size:20px;font-weight:bold;">
+                {{clubName}}
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:32px;color:#1f2933;font-size:16px;line-height:1.6;">
+                <p style="margin:0 0 16px;">Hallo {{firstName}},</p>
+                <p style="margin:0 0 16px;">
+                  herzlich willkommen bei <strong>{{clubName}}</strong>! Wir freuen uns,
+                  dich an Bord zu haben.
+                </p>
+                {{#if message}}
+                <p style="margin:0 0 16px;padding:16px;background:#f0f4ff;border-left:4px solid #0b5fff;border-radius:4px;">
+                  {{message}}
+                </p>
+                {{/if}}
+                <p style="margin:24px 0 0;">Sportliche Grüße<br />Dein {{clubName}} Team</p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px 32px;background:#f4f5f7;color:#7b8794;font-size:12px;">
+                Diese E-Mail wurde über den Champion Masters Email Helper versendet.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
