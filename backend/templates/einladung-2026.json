@@ -1,0 +1,15 @@
+{
+  "id": "einladung-2026",
+  "name": "Einladung 29. ChampionMasters 2026",
+  "template": "einladung-2026.hbs",
+  "subject": "{{vereinsname}} - Einladung zum 29. ALS ChampionMasters",
+  "placeholders": [
+    {
+      "key": "vereinsname",
+      "label": "Vereinsname",
+      "type": "text",
+      "required": true,
+      "default": ""
+    }
+  ]
+}
